@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_aufgabe5u_aspess",
+  "source_file": "Aufgabe5u.sas",
+  "source_blob_sha": "0bbc2868a7a9f21dfbddc6a8d7bcda983fb960c9",
+  "source_commit": "d970a069c6d45e6d3462968efc698da823ff4f7b",
+  "notes": "SPESSART beech-tree defoliation study (forestry health assessment: B1 defoliation class plus stand/site covariates Ng Ho Al Bs Bt Du Hu PHo). LIBNAME DANA (hardcoded Windows desktop path) replaced with a 20-row synthetic ASPESS sample built from plausible variable ranges (no real survey microdata used or available -- environmental/forestry data, not personal). PLOTS=ALL / ODS graphics dropped from PROC LOGISTIC, and 2 of the 4 original models omitted -- kept the full 8-predictor model plus the final 'Al Bs' reduced model the author's own comments flag as the interesting endpoint ('nur AL und BS signifikant genug'). ODS graphics across all 4 models exceeded the hosted API's 30s anonymous-tier execution budget (confirmed via HTTP 408 on the untrimmed script). DATA step, PROC SORT and all three PROC BOXPLOT calls are unmodified."
+}

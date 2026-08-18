@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T13:34:00Z",
+  "_captured_run_id": "r_ef1a34e5459046ab9a3b9fd71181d198",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote MARGARINE_1 (24 rows, 4 columns).",
+    "NOTE: PROC DISCRIM data=MARGARINE_1 method=Normal pool=Yes",
+    "NOTE: PROC CANDISC data=MARGARINE_1 ncan=None prefix=Can"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
