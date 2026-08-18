@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T13:36:00Z",
+  "_captured_run_id": "r_90e5ce76ff9a436a9e0851ebda9e299d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ASPESS (20 rows, 9 columns).",
+    "NOTE: Wrote ASPESS_2 (15 rows, 10 columns).",
+    "NOTE: PROC BOXPLOT data=ASPESS_2"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

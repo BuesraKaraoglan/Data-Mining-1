@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_aufgabe7v_margarine",
+  "source_file": "Aufgabe7v.sas",
+  "source_blob_sha": "f3277a266c601014c7370704088e438a2a2e0089",
+  "source_commit": "d970a069c6d45e6d3462968efc698da823ff4f7b",
+  "notes": "Margarine brand study (MARGARINE_1: 24 rows, spreadability x durability by brand A/B). LIBNAME EMD (hardcoded Windows path) dropped since the dataset is built entirely from inline DATALINES. PLOTS=ALL dropped from both PROC LOGISTIC calls and the PROC GPLOT / PROC TEMPLATE+SGRENDER canonical-plot block omitted -- ODS graphics rendering across the full script exceeded the hosted API's execution time budget (30s anonymous tier; confirmed via HTTP 408 on 3 attempts of the untrimmed script). PROC LOGISTIC (full+reduced), PROC MEANS, PROC PRINCOMP, PROC CANDISC and PROC DISCRIM with CROSSVALIDATE all kept and unmodified."
+}

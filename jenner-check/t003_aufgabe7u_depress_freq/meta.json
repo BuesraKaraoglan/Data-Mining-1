@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_aufgabe7u_depress_freq",
+  "source_file": "Aufgabe7u.sas",
+  "source_blob_sha": "7e242d9927971c09a2c3822ef15e78d065d1a2ee",
+  "source_commit": "d970a069c6d45e6d3462968efc698da823ff4f7b",
+  "notes": "Final self-contained block of Aufgabe7u.sas ('Sind Frauen depressiver?' — Are women more depressive?): inline DATALINES (4 rows, sex x depression-yes/no counts) feeding two PROC FREQ calls with WEIGHT + EXACT PCHI CHISQ FISHER. No path/libname edits needed; this block never referenced the script's external DAN.DEPRESS libname."
+}

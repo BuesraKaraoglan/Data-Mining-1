@@ -1,0 +1,156 @@
+                                                Sind Frauen depressiver?
+
+                                                   The FREQ Procedure
+
+Table of SEX by DEPRESSION_NEU
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+SEX |        JA |      NEIN |      Total
+----+-----------+-----------+-----------
+F   |        40 |       143 |        183
+    |     13.61 |     48.64 |      62.24
+    |     21.86 |     78.14 |     100.00
+    |     80.00 |     58.61 |      62.24
+----+-----------+-----------+-----------
+M   |        10 |       101 |        111
+    |      3.40 |     34.35 |      37.76
+    |      9.01 |     90.99 |     100.00
+    |     20.00 |     41.39 |      37.76
+----+-----------+-----------+-----------
+Total |        50 |       244 |        294
+
+Statistics for Table of SEX by DEPRESSION_NEU
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 8.0815       0.0045
+Likelihood Ratio Chi-Square               1 8.7268       0.0031
+Continuity Adj. Chi-Square                1 7.1968       0.0073
+Mantel-Haenszel Chi-Square                1 8.0541       0.0045
+
+Phi Coefficient                      0.1658
+Contingency Coefficient              0.1636
+Cramer's V                           0.1658
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                           40
+Left-sided Pr <= F                             0.9991
+Right-sided Pr >= F                            0.0028
+
+Table Probability (P)                          0.0019
+Two-sided Pr <= P                              0.0040
+
+Exact Statistics
+
+Pearson Chi-Square (Exact)                     0.0040
+Fisher's Exact Test (2-Tail)                   0.0040
+Fisher's Exact Test (Left)                     0.9991
+Fisher's Exact Test (Right)                    0.0028
+
+Statistics for Table of SEX by DEPRESSION_NEU
+
+Statistic                             Value          ASE
+--------------------------------------------------------
+Phi Coefficient                      0.1658
+Cramer's V                           0.1658
+Contingency Coefficient              0.1636
+Gamma                                0.4771
+Kendall's Tau-b                      0.1658
+Stuart's Tau-c                       0.1208
+Somers' D C|R (SMDCR)                0.1285
+Somers' D R|C (SMDRC)                0.2139
+Pearson Correlation                  0.1658
+Spearman Correlation                 0.1658
+
+
+Cochran-Mantel-Haenszel Statistics for Table of SEX by DEPRESSION_NEU
+
+Statistic                             Value     DF         Prob
+--------------------------------------------------------------
+Nonzero Correlation                  8.0541      1       0.0045
+Row Mean Scores Differ               8.0541      1       0.0045
+General Association                  8.0541      1       0.0045
+
+                                                Sind Frauen depressiver?
+
+                                                   The FREQ Procedure
+
+Table of DEPRESSION_NEU by SEX
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+DEPRESSION_NEU |         F |         M |      Total
+---------------+-----------+-----------+-----------
+JA             |        40 |        10 |         50
+               |     13.61 |      3.40 |      17.01
+               |     80.00 |     20.00 |     100.00
+               |     21.86 |      9.01 |      17.01
+---------------+-----------+-----------+-----------
+NEIN           |       143 |       101 |        244
+               |     48.64 |     34.35 |      82.99
+               |     58.61 |     41.39 |     100.00
+               |     78.14 |     90.99 |      82.99
+---------------+-----------+-----------+-----------
+Total          |       183 |       111 |        294
+
+Statistics for Table of DEPRESSION_NEU by SEX
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 8.0815       0.0045
+Likelihood Ratio Chi-Square               1 8.7268       0.0031
+Continuity Adj. Chi-Square                1 7.1968       0.0073
+Mantel-Haenszel Chi-Square                1 8.0541       0.0045
+
+Phi Coefficient                      0.1658
+Contingency Coefficient              0.1636
+Cramer's V                           0.1658
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                           40
+Left-sided Pr <= F                             0.9991
+Right-sided Pr >= F                            0.0028
+
+Table Probability (P)                          0.0019
+Two-sided Pr <= P                              0.0040
+
+Exact Statistics
+
+Pearson Chi-Square (Exact)                     0.0040
+Fisher's Exact Test (2-Tail)                   0.0040
+Fisher's Exact Test (Left)                     0.9991
+Fisher's Exact Test (Right)                    0.0028
+
+Statistics for Table of DEPRESSION_NEU by SEX
+
+Statistic                             Value          ASE
+--------------------------------------------------------
+Phi Coefficient                      0.1658
+Cramer's V                           0.1658
+Contingency Coefficient              0.1636
+Gamma                                0.4771
+Kendall's Tau-b                      0.1658
+Stuart's Tau-c                       0.1208
+Somers' D C|R (SMDCR)                0.2139
+Somers' D R|C (SMDRC)                0.1285
+Pearson Correlation                  0.1658
+Spearman Correlation                 0.1658
+
+
+Cochran-Mantel-Haenszel Statistics for Table of DEPRESSION_NEU by SEX
+
+Statistic                             Value     DF         Prob
+--------------------------------------------------------------
+Nonzero Correlation                  8.0541      1       0.0045
+Row Mean Scores Differ               8.0541      1       0.0045
+General Association                  8.0541      1       0.0045
+

@@ -1,0 +1,51 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ASPESS
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote ASPESS (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ASPESS_2
+
+
+NOTE: Read 20 rows from ASPESS.
+NOTE: Wrote ASPESS_2 (15 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=ASPESS_2
+
+NOTE: Read 15 rows from ASPESS_2.
+NOTE: Wrote ASPESS_2 (15 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Boxplot.
+NOTE: PROC BOXPLOT data=ASPESS_2
+
+NOTE: ODS plot written: boxplot.spec.json
+NOTE: PROC BOXPLOT data=ASPESS_2
+
+NOTE: ODS plot written: boxplot.spec.json
+NOTE: PROC BOXPLOT data=ASPESS_2
+
+NOTE: ODS plot written: boxplot.spec.json
+NOTE: Option TITLE changed to Log. Regression for Beginners - Spessart (SAS).
+NOTE: PROC LOGISTIC data=ASPESS_2
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset predicted written with 15 observations.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC PRINT data=predicted
+
+NOTE: PROC PRINT completed: 15 observations printed, 12 variables
+NOTE: Option TITLE changed to Erweiterungen.
+NOTE: PROC LOGISTIC data=ASPESS_2
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset predicted written with 15 observations.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC PRINT data=predicted
+
+NOTE: PROC PRINT completed: 15 observations printed, 12 variables
